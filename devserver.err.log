@@ -1,0 +1,3186 @@
+[1m[33mComponent HMR has been enabled, see https://angular.dev/hmr for more info.[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'doingCount' does not exist on type 'AppComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:19:17:
+[37m      19 │         <span>{{ [32mdoingCount[37m }} currently active</span>
+         ╵                  [32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:50:15:
+[37m      50 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'doingCount' does not exist on type 'AppComponent'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:31:17:
+[37m      31 │       <strong>{{ [32mdoingCount[37m }}</strong>
+         ╵                  [32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:50:15:
+[37m      50 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG9: Property 'doing' does not exist on type 'TopicStat'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:56:41:
+[37m      56 │ ...topic.done }} done, {{ topic.[32mdoing[37m }} active, {{ topic.total }}...
+         ╵                                 [32m~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:50:15:
+[37m      50 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:14:14:
+[37m      14 │         <span>[32m{{ completedCount/ }}%[37m</span>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG2: Object is possibly 'undefined'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:14:17:
+[37m      14 │         <span>{{ [32mcompletedCount/[37m }}%</span>
+         ╵                  [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:18:16:
+[37m      18 │         <strong>[32m{{ completedCount }} / {{ totalCount }}[37m</strong>
+         ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:19:14:
+[37m      19 │         <span>[32m{{ todoCount }} still to do[37m</span>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:27:14:
+[37m      27 │       <strong>[32m{{ completedCount }}[37m</strong>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:31:14:
+[37m      31 │       <strong>[32m{{ todoCount }}[37m</strong>
+         ╵               [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:35:14:
+[37m      35 │       <strong>[32m{{ averageConfidence }}/5[37m</strong>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:42:6:
+[37m      42 │       [32m*ngFor="let topic of topicStats"[37m
+         ╵       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:43:22:
+[37m      43 │       [class.active]="[32mselectedTopic === topic.name[37m"
+         ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:44:15:
+[37m      44 │       (click)="[32mopenTopicWindow(topic.name)[37m"
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:45:23:
+[37m      45 │       (keydown.enter)="[32mopenTopicWindow(topic.name)[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:46:23:
+[37m      46 │       (keydown.space)="[32mopenTopicWindow(topic.name)[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:50:12:
+[37m      50 │         <h2>[32m{{ topic.name }}[37m</h2>
+         ╵             [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:51:14:
+[37m      51 │         <span>[32m{{ topic.percent }}%[37m</span>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:54:31:
+[37m      54 │         <span [style.width.%]="[32mtopic.percent[37m"></span>
+         ╵                                [32m~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:56:9:
+[37m      56 │       <p>[32m{{ topic.done }} done, {{ topic.todo }} to do, {{ topic.t[37m...
+         ╵          [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:61:42:
+[37m      61 │     <form class="add-problem" (ngSubmit)="[32maddProblem()[37m">
+         ╵                                           [32m~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:69:62:
+[37m      69 │ ...ame="topic" list="topic-options" [(ngModel)]="[32mnewProblem.topic[37m" />
+         ╵                                                  [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:69:62:
+[37m      69 │ ...ame="topic" list="topic-options" [(ngModel)]="[32mnewProblem.topic[37m" />
+         ╵                                                  [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:71:18:
+[37m      71 │           <option [32m*ngFor="let topic of topics"[37m [value]="topic" [di...
+         ╵                   [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:71:56:
+[37m      71 │ ...et topic of topics" [value]="[32mtopic[37m" [disabled]="topic === 'All'...
+         ╵                                 [32m~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:71:75:
+[37m      71 │ ... of topics" [value]="topic" [disabled]="[32mtopic === 'All'[37m"></option>
+         ╵                                            [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:79:23:
+[37m      79 │           [(ngModel)]="[32mnewProblem.title[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:79:23:
+[37m      79 │           [(ngModel)]="[32mnewProblem.title[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:87:47:
+[37m      87 │ ...    <select name="difficulty" [(ngModel)]="[32mnewProblem.difficulty[37m">
+         ╵                                               [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:87:47:
+[37m      87 │ ...    <select name="difficulty" [(ngModel)]="[32mnewProblem.difficulty[37m">
+         ╵                                               [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:88:18:
+[37m      88 │ ...    <option [32m*ngFor="let difficulty of difficulties"[37m [value]="di...
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:88:67:
+[37m      88 │ ...tion *ngFor="let difficulty of difficulties" [value]="[32mdifficulty[37m">
+         ╵                                                          [32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:89:12:
+[37m      89 │             [32m{{ difficulty }}[37m
+         ╵             [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:98:23:
+[37m      98 │           [(ngModel)]="[32mnewProblem.leetcodeUrl[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:98:23:
+[37m      98 │           [(ngModel)]="[32mnewProblem.leetcodeUrl[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:110:10:
+[37m      110 │           [32m*ngFor="let topic of topics"[37m
+          ╵           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:111:28:
+[37m      111 │           [class.selected]="[32mselectedTopic === topic[37m"
+          ╵                             [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:112:19:
+[37m      112 │           (click)="[32mselectedTopic = topic[37m"
+          ╵                    [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:114:10:
+[37m      114 │           [32m{{ topic }}[37m
+          ╵           [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:120:42:
+[37m      120 │ ...t type="search" [(ngModel)]="[32mquery[37m" placeholder="Topic, proble...
+          ╵                                 [32m~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:120:42:
+[37m      120 │ ...t type="search" [(ngModel)]="[32mquery[37m" placeholder="Topic, proble...
+          ╵                                 [32m~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:128:21:
+[37m      128 │           [ngModel]="[32mstatusFilter[37m"
+          ╵                      [32m~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:129:27:
+[37m      129 │           (ngModelChange)="[32msetStatusFilter($event)[37m"
+          ╵                            [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:133:18:
+[37m      133 │           <option [32m*ngFor="let status of statuses"[37m [value]="status...
+          ╵                   [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:133:59:
+[37m      133 │ ...r="let status of statuses" [value]="[32mstatus[37m">{{ status }}</option>
+          ╵                                        [32m~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:133:67:
+[37m      133 │ ...r="let status of statuses" [value]="status">[32m{{ status }}[37m</option>
+          ╵                                                [32m~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:140:21:
+[37m      140 │           [ngModel]="[32mdifficultyFilter[37m"
+          ╵                      [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:141:27:
+[37m      141 │           (ngModelChange)="[32msetDifficultyFilter($event)[37m"
+          ╵                            [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:145:18:
+[37m      145 │ ...    <option [32m*ngFor="let difficulty of difficulties"[37m [value]="d...
+          ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:145:67:
+[37m      145 │ ...ion *ngFor="let difficulty of difficulties" [value]="[32mdifficulty[37m">
+          ╵                                                         [32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:146:12:
+[37m      146 │             [32m{{ difficulty }}[37m
+          ╵             [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:153:27:
+[37m      153 │         <select [ngModel]="[32msortKey[37m" (ngModelChange)="setSort($eve...
+          ╵                            [32m~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:153:53:
+[37m      153 │ ...odel]="sortKey" (ngModelChange)="[32msetSort($event)[37m" name="sortKey">
+          ╵                                     [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:154:18:
+[37m      154 │ ...      <option [32m*ngFor="let option of sortOptions"[37m [value]="opti...
+          ╵                  [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:154:62:
+[37m      154 │ ...option *ngFor="let option of sortOptions" [value]="[32moption.value[37m">
+          ╵                                                       [32m~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:155:12:
+[37m      155 │             [32m{{ option.label }}[37m
+          ╵             [32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:163:28:
+[37m      163 │           [class.selected]="[32msortDirection === 'asc'[37m"
+          ╵                             [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:164:19:
+[37m      164 │           (click)="[32msetSortDirection('asc')[37m"
+          ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:170:28:
+[37m      170 │           [class.selected]="[32msortDirection === 'desc'[37m"
+          ╵                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:171:19:
+[37m      171 │           (click)="[32msetSortDirection('desc')[37m"
+          ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:183:65:
+[37m      183 │ ...ton type="button" class="sort-header" (click)="[32msetSort('topic')[37m">
+          ╵                                                   [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:184:28:
+[37m      184 │ ...      Topic <span [32m*ngIf="sortKey === 'topic'"[37m>{{ sortDirection...
+          ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:184:56:
+[37m      184 │ ...opic <span *ngIf="sortKey === 'topic'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:188:65:
+[37m      188 │ ...ton type="button" class="sort-header" (click)="[32msetSort('title')[37m">
+          ╵                                                   [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:189:34:
+[37m      189 │ ...Problem row <span [32m*ngIf="sortKey === 'title'"[37m>{{ sortDirection...
+          ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:189:62:
+[37m      189 │ ... row <span *ngIf="sortKey === 'title'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:193:65:
+[37m      193 │ ...ype="button" class="sort-header" (click)="[32msetSort('difficulty')[37m">
+          ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:194:33:
+[37m      194 │ ...fficulty <span [32m*ngIf="sortKey === 'difficulty'"[37m>{{ sortDirecti...
+          ╵                   [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:194:66:
+[37m      194 │ ...<span *ngIf="sortKey === 'difficulty'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:199:65:
+[37m      199 │ ...on type="button" class="sort-header" (click)="[32msetSort('status')[37m">
+          ╵                                                  [32m~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:200:29:
+[37m      200 │ ...    Status <span [32m*ngIf="sortKey === 'status'"[37m>{{ sortDirection...
+          ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:200:58:
+[37m      200 │ ...tus <span *ngIf="sortKey === 'status'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:204:65:
+[37m      204 │ ...ype="button" class="sort-header" (click)="[32msetSort('confidence')[37m">
+          ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:205:33:
+[37m      205 │ ...nfidence <span [32m*ngIf="sortKey === 'confidence'"[37m>{{ sortDirecti...
+          ╵                   [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:205:66:
+[37m      205 │ ...<span *ngIf="sortKey === 'confidence'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:212:14:
+[37m      212 │           <tr [32m*ngFor="let row of paginatedRows; trackBy: trackById"[37m>
+          ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:214:39:
+[37m      214 │               <span class="topic-chip">[32m{{ row.topic }}[37m</span>
+          ╵                                        [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:216:37:
+[37m      216 │             <td class="problem-name">[32m{{ row.title }}[37m</td>
+          ╵                                      [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:218:48:
+[37m      218 │ ... <span class="difficulty" [class]="[32mrow.difficulty.toLowerCase()[37m">
+          ╵                                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:219:16:
+[37m      219 │                 [32m{{ row.difficulty }}[37m
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:223:47:
+[37m      223 │ ..."leetcode-link" [href]="[32mrow.leetcodeUrl[37m" target="_blank" rel="...
+          ╵                            [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:231:30:
+[37m      231 │                 [class.done]="[32mrow.status === 'done'[37m"
+          ╵                               [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:232:25:
+[37m      232 │                 (click)="[32mtoggleStatus(row)[37m"
+          ╵                          [32m~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:233:37:
+[37m      233 │                 [attr.aria-pressed]="[32mrow.status === 'done'[37m"
+          ╵                                      [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:236:16:
+[37m      236 │                 [32m{{ row.status === 'done' ? 'done' : 'todo' }}[37m
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:244:29:
+[37m      244 │                 [(ngModel)]="[32mrow.confidence[37m"
+          ╵                              [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:244:29:
+[37m      244 │                 [(ngModel)]="[32mrow.confidence[37m"
+          ╵                              [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:245:25:
+[37m      245 │                 (input)="[32msave()[37m"
+          ╵                          [32m~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:246:35:
+[37m      246 │                 [attr.aria-label]="[32m'Confidence for ' + row.title[37m"
+          ╵                                    [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:248:22:
+[37m      248 │               <strong>[32m{{ row.confidence }}[37m</strong>
+          ╵                       [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:252:29:
+[37m      252 │                 [(ngModel)]="[32mrow.notes[37m"
+          ╵                              [32m~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:252:29:
+[37m      252 │                 [(ngModel)]="[32mrow.notes[37m"
+          ╵                              [32m~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:253:25:
+[37m      253 │                 (input)="[32msave()[37m"
+          ╵                          [32m~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:255:35:
+[37m      255 │                 [attr.aria-label]="[32m'Notes for ' + row.title[37m"
+          ╵                                    [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:265:8:
+[37m      265 │         [32mShowing {{ visibleStart }}-{{ visibleEnd }} of {{ filtere[37m...
+          ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:271:29:
+[37m      271 │           <select [ngModel]="[32mpageSize[37m" (ngModelChange)="setPageSi...
+          ╵                              [32m~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:271:56:
+[37m      271 │ ..."pageSize" (ngModelChange)="[32msetPageSize($event)[37m" name="pageSize">
+          ╵                                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:272:20:
+[37m      272 │ ...     <option [32m*ngFor="let size of pageSizeOptions"[37m [value]="siz...
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:272:66:
+[37m      272 │ ...="let size of pageSizeOptions" [value]="[32msize[37m">{{ size }}</option>
+          ╵                                            [32m~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:272:72:
+[37m      272 │ ...="let size of pageSizeOptions" [value]="size">[32m{{ size }}[37m</option>
+          ╵                                                  [32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:276:39:
+[37m      276 │ ...on type="button" (click)="[32mgoToPage(1)[37m" [disabled]="currentPage...
+          ╵                              [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:276:64:
+[37m      276 │ ...pe="button" (click)="goToPage(1)" [disabled]="[32mcurrentPage === 1[37m">
+          ╵                                                  [32m~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:279:39:
+[37m      279 │ ...="button" (click)="[32mgoToPage(currentPage - 1)[37m" [disabled]="curr...
+          ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:279:78:
+[37m      279 │ ...lick)="goToPage(currentPage - 1)" [disabled]="[32mcurrentPage === 1[37m">
+          ╵                                                  [32m~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:282:16:
+[37m      282 │         <strong>[32mPage {{ currentPage }} / {{ totalPages }}[37m</strong>
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:285:19:
+[37m      285 │           (click)="[32mgoToPage(currentPage + 1)[37m"
+          ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:286:22:
+[37m      286 │           [disabled]="[32mcurrentPage === totalPages[37m"
+          ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:290:39:
+[37m      290 │ ...pe="button" (click)="[32mgoToPage(totalPages)[37m" [disabled]="current...
+          ╵                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:290:73:
+[37m      290 │ ...)="goToPage(totalPages)" [disabled]="[32mcurrentPage === totalPages[37m">
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:298:51:
+[37m      298 │ ..." class="reset" (click)="[32mresetProgress()[37m">Reset progress</button>
+          ╵                             [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:302:31:
+[37m      302 │ ...lass="topic-modal" [32m*ngIf="activeTopicWindow"[37m (click)="closeTop...
+          ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:302:66:
+[37m      302 │ ...ic-modal" *ngIf="activeTopicWindow" (click)="[32mcloseTopicWindow()[37m">
+          ╵                                                 [32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:303:43:
+[37m      303 │ ...<article class="topic-window" (click)="[32m$event.stopPropagation()[37m">
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:307:14:
+[37m      307 │           <h2>[32m{{ activeTopicWindow }}[37m</h2>
+          ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:308:16:
+[37m      308 │           <span [32m*ngIf="activeTopicStat"[37m>
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:309:12:
+[37m      309 │             [32m{{ activeTopicStat.done }} solved of {{ activeTopicSt[37m...
+          ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:312:59:
+[37m      312 │ ...icon-button" (click)="[32mcloseTopicWindow()[37m" aria-label="Close to...
+          ╵                          [32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:317:29:
+[37m      317 │       <div class="modal-bar" [32m*ngIf="activeTopicStat"[37m>
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:318:31:
+[37m      318 │         <span [style.width.%]="[32mactiveTopicStat.percent[37m"></span>
+          ╵                                [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:322:38:
+[37m      322 │ ...lem-card" [32m*ngFor="let row of activeTopicRows; trackBy: trackBy[37m...
+          ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:324:46:
+[37m      324 │ ...iculty" [class]="[32mrow.difficulty.toLowerCase()[37m">{{ row.difficul...
+          ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:324:76:
+[37m      324 │ ...class]="row.difficulty.toLowerCase()">[32m{{ row.difficulty }}[37m</span>
+          ╵                                          [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:325:16:
+[37m      325 │             <h3>[32m{{ row.title }}[37m</h3>
+          ╵                 [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:326:15:
+[37m      326 │ ...       <p>[32m{{ row.status }} - confidence {{ row.confidence }}/5[37m...
+          ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/ }}% at the end of the expression [{{ completedCount/ }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:329:43:
+[37m      329 │ ..."leetcode-link" [href]="[32mrow.leetcodeUrl[37m" target="_blank" rel="...
+          ╵                            [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:14:14:
+[37m      14 │         <span>[32m{{ completedCount/totalCount* }}%[37m</span>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG2: Object is possibly 'undefined'.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:14:17:
+[37m      14 │         <span>{{ [32mcompletedCount/totalCount*[37m }}%</span>
+         ╵                  [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:18:16:
+[37m      18 │         <strong>[32m{{ completedCount }} / {{ totalCount }}[37m</strong>
+         ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:19:14:
+[37m      19 │         <span>[32m{{ todoCount }} still to do[37m</span>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:27:14:
+[37m      27 │       <strong>[32m{{ completedCount }}[37m</strong>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:31:14:
+[37m      31 │       <strong>[32m{{ todoCount }}[37m</strong>
+         ╵               [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:35:14:
+[37m      35 │       <strong>[32m{{ averageConfidence }}/5[37m</strong>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:42:6:
+[37m      42 │       [32m*ngFor="let topic of topicStats"[37m
+         ╵       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:43:22:
+[37m      43 │       [class.active]="[32mselectedTopic === topic.name[37m"
+         ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:44:15:
+[37m      44 │       (click)="[32mopenTopicWindow(topic.name)[37m"
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:45:23:
+[37m      45 │       (keydown.enter)="[32mopenTopicWindow(topic.name)[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:46:23:
+[37m      46 │       (keydown.space)="[32mopenTopicWindow(topic.name)[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:50:12:
+[37m      50 │         <h2>[32m{{ topic.name }}[37m</h2>
+         ╵             [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:51:14:
+[37m      51 │         <span>[32m{{ topic.percent }}%[37m</span>
+         ╵               [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:54:31:
+[37m      54 │         <span [style.width.%]="[32mtopic.percent[37m"></span>
+         ╵                                [32m~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:56:9:
+[37m      56 │       <p>[32m{{ topic.done }} done, {{ topic.todo }} to do, {{ topic.t[37m...
+         ╵          [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:61:42:
+[37m      61 │     <form class="add-problem" (ngSubmit)="[32maddProblem()[37m">
+         ╵                                           [32m~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:69:62:
+[37m      69 │ ...ame="topic" list="topic-options" [(ngModel)]="[32mnewProblem.topic[37m" />
+         ╵                                                  [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:69:62:
+[37m      69 │ ...ame="topic" list="topic-options" [(ngModel)]="[32mnewProblem.topic[37m" />
+         ╵                                                  [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:71:18:
+[37m      71 │           <option [32m*ngFor="let topic of topics"[37m [value]="topic" [di...
+         ╵                   [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:71:56:
+[37m      71 │ ...et topic of topics" [value]="[32mtopic[37m" [disabled]="topic === 'All'...
+         ╵                                 [32m~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:71:75:
+[37m      71 │ ... of topics" [value]="topic" [disabled]="[32mtopic === 'All'[37m"></option>
+         ╵                                            [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:79:23:
+[37m      79 │           [(ngModel)]="[32mnewProblem.title[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:79:23:
+[37m      79 │           [(ngModel)]="[32mnewProblem.title[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:87:47:
+[37m      87 │ ...    <select name="difficulty" [(ngModel)]="[32mnewProblem.difficulty[37m">
+         ╵                                               [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:87:47:
+[37m      87 │ ...    <select name="difficulty" [(ngModel)]="[32mnewProblem.difficulty[37m">
+         ╵                                               [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:88:18:
+[37m      88 │ ...    <option [32m*ngFor="let difficulty of difficulties"[37m [value]="di...
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:88:67:
+[37m      88 │ ...tion *ngFor="let difficulty of difficulties" [value]="[32mdifficulty[37m">
+         ╵                                                          [32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:89:12:
+[37m      89 │             [32m{{ difficulty }}[37m
+         ╵             [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:98:23:
+[37m      98 │           [(ngModel)]="[32mnewProblem.leetcodeUrl[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:98:23:
+[37m      98 │           [(ngModel)]="[32mnewProblem.leetcodeUrl[37m"
+         ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:110:10:
+[37m      110 │           [32m*ngFor="let topic of topics"[37m
+          ╵           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:111:28:
+[37m      111 │           [class.selected]="[32mselectedTopic === topic[37m"
+          ╵                             [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:112:19:
+[37m      112 │           (click)="[32mselectedTopic = topic[37m"
+          ╵                    [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:114:10:
+[37m      114 │           [32m{{ topic }}[37m
+          ╵           [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:120:42:
+[37m      120 │ ...t type="search" [(ngModel)]="[32mquery[37m" placeholder="Topic, proble...
+          ╵                                 [32m~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:120:42:
+[37m      120 │ ...t type="search" [(ngModel)]="[32mquery[37m" placeholder="Topic, proble...
+          ╵                                 [32m~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:128:21:
+[37m      128 │           [ngModel]="[32mstatusFilter[37m"
+          ╵                      [32m~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:129:27:
+[37m      129 │           (ngModelChange)="[32msetStatusFilter($event)[37m"
+          ╵                            [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:133:18:
+[37m      133 │           <option [32m*ngFor="let status of statuses"[37m [value]="status...
+          ╵                   [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:133:59:
+[37m      133 │ ...r="let status of statuses" [value]="[32mstatus[37m">{{ status }}</option>
+          ╵                                        [32m~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:133:67:
+[37m      133 │ ...r="let status of statuses" [value]="status">[32m{{ status }}[37m</option>
+          ╵                                                [32m~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:140:21:
+[37m      140 │           [ngModel]="[32mdifficultyFilter[37m"
+          ╵                      [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:141:27:
+[37m      141 │           (ngModelChange)="[32msetDifficultyFilter($event)[37m"
+          ╵                            [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:145:18:
+[37m      145 │ ...    <option [32m*ngFor="let difficulty of difficulties"[37m [value]="d...
+          ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:145:67:
+[37m      145 │ ...ion *ngFor="let difficulty of difficulties" [value]="[32mdifficulty[37m">
+          ╵                                                         [32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:146:12:
+[37m      146 │             [32m{{ difficulty }}[37m
+          ╵             [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:153:27:
+[37m      153 │         <select [ngModel]="[32msortKey[37m" (ngModelChange)="setSort($eve...
+          ╵                            [32m~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:153:53:
+[37m      153 │ ...odel]="sortKey" (ngModelChange)="[32msetSort($event)[37m" name="sortKey">
+          ╵                                     [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:154:18:
+[37m      154 │ ...      <option [32m*ngFor="let option of sortOptions"[37m [value]="opti...
+          ╵                  [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:154:62:
+[37m      154 │ ...option *ngFor="let option of sortOptions" [value]="[32moption.value[37m">
+          ╵                                                       [32m~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:155:12:
+[37m      155 │             [32m{{ option.label }}[37m
+          ╵             [32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:163:28:
+[37m      163 │           [class.selected]="[32msortDirection === 'asc'[37m"
+          ╵                             [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:164:19:
+[37m      164 │           (click)="[32msetSortDirection('asc')[37m"
+          ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:170:28:
+[37m      170 │           [class.selected]="[32msortDirection === 'desc'[37m"
+          ╵                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:171:19:
+[37m      171 │           (click)="[32msetSortDirection('desc')[37m"
+          ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:183:65:
+[37m      183 │ ...ton type="button" class="sort-header" (click)="[32msetSort('topic')[37m">
+          ╵                                                   [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:184:28:
+[37m      184 │ ...      Topic <span [32m*ngIf="sortKey === 'topic'"[37m>{{ sortDirection...
+          ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:184:56:
+[37m      184 │ ...opic <span *ngIf="sortKey === 'topic'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:188:65:
+[37m      188 │ ...ton type="button" class="sort-header" (click)="[32msetSort('title')[37m">
+          ╵                                                   [32m~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:189:34:
+[37m      189 │ ...Problem row <span [32m*ngIf="sortKey === 'title'"[37m>{{ sortDirection...
+          ╵                      [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:189:62:
+[37m      189 │ ... row <span *ngIf="sortKey === 'title'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:193:65:
+[37m      193 │ ...ype="button" class="sort-header" (click)="[32msetSort('difficulty')[37m">
+          ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:194:33:
+[37m      194 │ ...fficulty <span [32m*ngIf="sortKey === 'difficulty'"[37m>{{ sortDirecti...
+          ╵                   [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:194:66:
+[37m      194 │ ...<span *ngIf="sortKey === 'difficulty'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:199:65:
+[37m      199 │ ...on type="button" class="sort-header" (click)="[32msetSort('status')[37m">
+          ╵                                                  [32m~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:200:29:
+[37m      200 │ ...    Status <span [32m*ngIf="sortKey === 'status'"[37m>{{ sortDirection...
+          ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:200:58:
+[37m      200 │ ...tus <span *ngIf="sortKey === 'status'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:204:65:
+[37m      204 │ ...ype="button" class="sort-header" (click)="[32msetSort('confidence')[37m">
+          ╵                                              [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:205:33:
+[37m      205 │ ...nfidence <span [32m*ngIf="sortKey === 'confidence'"[37m>{{ sortDirecti...
+          ╵                   [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:205:66:
+[37m      205 │ ...<span *ngIf="sortKey === 'confidence'">[32m{{ sortDirection }}[37m</span>
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:212:14:
+[37m      212 │           <tr [32m*ngFor="let row of paginatedRows; trackBy: trackById"[37m>
+          ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:214:39:
+[37m      214 │               <span class="topic-chip">[32m{{ row.topic }}[37m</span>
+          ╵                                        [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:216:37:
+[37m      216 │             <td class="problem-name">[32m{{ row.title }}[37m</td>
+          ╵                                      [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:218:48:
+[37m      218 │ ... <span class="difficulty" [class]="[32mrow.difficulty.toLowerCase()[37m">
+          ╵                                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:219:16:
+[37m      219 │                 [32m{{ row.difficulty }}[37m
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:223:47:
+[37m      223 │ ..."leetcode-link" [href]="[32mrow.leetcodeUrl[37m" target="_blank" rel="...
+          ╵                            [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:231:30:
+[37m      231 │                 [class.done]="[32mrow.status === 'done'[37m"
+          ╵                               [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:232:25:
+[37m      232 │                 (click)="[32mtoggleStatus(row)[37m"
+          ╵                          [32m~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:233:37:
+[37m      233 │                 [attr.aria-pressed]="[32mrow.status === 'done'[37m"
+          ╵                                      [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:236:16:
+[37m      236 │                 [32m{{ row.status === 'done' ? 'done' : 'todo' }}[37m
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:244:29:
+[37m      244 │                 [(ngModel)]="[32mrow.confidence[37m"
+          ╵                              [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:244:29:
+[37m      244 │                 [(ngModel)]="[32mrow.confidence[37m"
+          ╵                              [32m~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:245:25:
+[37m      245 │                 (input)="[32msave()[37m"
+          ╵                          [32m~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:246:35:
+[37m      246 │                 [attr.aria-label]="[32m'Confidence for ' + row.title[37m"
+          ╵                                    [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:248:22:
+[37m      248 │               <strong>[32m{{ row.confidence }}[37m</strong>
+          ╵                       [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:252:29:
+[37m      252 │                 [(ngModel)]="[32mrow.notes[37m"
+          ╵                              [32m~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:252:29:
+[37m      252 │                 [(ngModel)]="[32mrow.notes[37m"
+          ╵                              [32m~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:253:25:
+[37m      253 │                 (input)="[32msave()[37m"
+          ╵                          [32m~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:255:35:
+[37m      255 │                 [attr.aria-label]="[32m'Notes for ' + row.title[37m"
+          ╵                                    [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:265:8:
+[37m      265 │         [32mShowing {{ visibleStart }}-{{ visibleEnd }} of {{ filtere[37m...
+          ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:271:29:
+[37m      271 │           <select [ngModel]="[32mpageSize[37m" (ngModelChange)="setPageSi...
+          ╵                              [32m~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:271:56:
+[37m      271 │ ..."pageSize" (ngModelChange)="[32msetPageSize($event)[37m" name="pageSize">
+          ╵                                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:272:20:
+[37m      272 │ ...     <option [32m*ngFor="let size of pageSizeOptions"[37m [value]="siz...
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:272:66:
+[37m      272 │ ...="let size of pageSizeOptions" [value]="[32msize[37m">{{ size }}</option>
+          ╵                                            [32m~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:272:72:
+[37m      272 │ ...="let size of pageSizeOptions" [value]="size">[32m{{ size }}[37m</option>
+          ╵                                                  [32m~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:276:39:
+[37m      276 │ ...on type="button" (click)="[32mgoToPage(1)[37m" [disabled]="currentPage...
+          ╵                              [32m~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:276:64:
+[37m      276 │ ...pe="button" (click)="goToPage(1)" [disabled]="[32mcurrentPage === 1[37m">
+          ╵                                                  [32m~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:279:39:
+[37m      279 │ ...="button" (click)="[32mgoToPage(currentPage - 1)[37m" [disabled]="curr...
+          ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:279:78:
+[37m      279 │ ...lick)="goToPage(currentPage - 1)" [disabled]="[32mcurrentPage === 1[37m">
+          ╵                                                  [32m~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:282:16:
+[37m      282 │         <strong>[32mPage {{ currentPage }} / {{ totalPages }}[37m</strong>
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:285:19:
+[37m      285 │           (click)="[32mgoToPage(currentPage + 1)[37m"
+          ╵                    [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:286:22:
+[37m      286 │           [disabled]="[32mcurrentPage === totalPages[37m"
+          ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:290:39:
+[37m      290 │ ...pe="button" (click)="[32mgoToPage(totalPages)[37m" [disabled]="current...
+          ╵                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:290:73:
+[37m      290 │ ...)="goToPage(totalPages)" [disabled]="[32mcurrentPage === totalPages[37m">
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:298:51:
+[37m      298 │ ..." class="reset" (click)="[32mresetProgress()[37m">Reset progress</button>
+          ╵                             [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:302:31:
+[37m      302 │ ...lass="topic-modal" [32m*ngIf="activeTopicWindow"[37m (click)="closeTop...
+          ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:302:66:
+[37m      302 │ ...ic-modal" *ngIf="activeTopicWindow" (click)="[32mcloseTopicWindow()[37m">
+          ╵                                                 [32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:303:43:
+[37m      303 │ ...<article class="topic-window" (click)="[32m$event.stopPropagation()[37m">
+          ╵                                           [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:307:14:
+[37m      307 │           <h2>[32m{{ activeTopicWindow }}[37m</h2>
+          ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:308:16:
+[37m      308 │           <span [32m*ngIf="activeTopicStat"[37m>
+          ╵                 [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:309:12:
+[37m      309 │             [32m{{ activeTopicStat.done }} solved of {{ activeTopicSt[37m...
+          ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:312:59:
+[37m      312 │ ...icon-button" (click)="[32mcloseTopicWindow()[37m" aria-label="Close to...
+          ╵                          [32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:317:29:
+[37m      317 │       <div class="modal-bar" [32m*ngIf="activeTopicStat"[37m>
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:318:31:
+[37m      318 │         <span [style.width.%]="[32mactiveTopicStat.percent[37m"></span>
+          ╵                                [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:322:38:
+[37m      322 │ ...lem-card" [32m*ngFor="let row of activeTopicRows; trackBy: trackBy[37m...
+          ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:324:46:
+[37m      324 │ ...iculty" [class]="[32mrow.difficulty.toLowerCase()[37m">{{ row.difficul...
+          ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:324:76:
+[37m      324 │ ...class]="row.difficulty.toLowerCase()">[32m{{ row.difficulty }}[37m</span>
+          ╵                                          [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:325:16:
+[37m      325 │             <h3>[32m{{ row.title }}[37m</h3>
+          ╵                 [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:326:15:
+[37m      326 │ ...       <p>[32m{{ row.status }} - confidence {{ row.confidence }}/5[37m...
+          ╵              [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mNG5002: Parser Error: Unexpected end of expression: {{ completedCount/totalCount* }}% at the end of the expression [{{ completedCount/totalCount* }}%] in C:\Users\shami\Documents\Codex\2026-05-11\i-want-to-have-a-local-2\dsa-tracker\src\app\app.component.html@13:14[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/app.component.html:329:43:
+[37m      329 │ ..."leetcode-link" [href]="[32mrow.leetcodeUrl[37m" target="_blank" rel="...
+          ╵                            [32m~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component AppComponent.
+
+    src/app/app.component.ts:71:15:
+[37m      71 │   templateUrl: [32m'./app.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m

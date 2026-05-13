@@ -1,0 +1,336 @@
+<main class="shell">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Local DSA command center</p>
+      <h1>Track every topic, every row, every little win.</h1>
+      <p class="hero-copy">
+        A clean dashboard for topic-level progress, overall momentum, confidence, and notes
+        that stay saved in this browser.
+      </p>
+    </div>
+
+    <div class="overall-panel" aria-label="Overall progress">
+      <div class="ring" [style.--progress]="overallPercent + '%'">
+        <span>{{ completedCount/totalCount*100 }}%</span>
+      </div>
+      <div>
+        <p class="panel-label">Overall solved</p>
+        <strong>{{ completedCount }} / {{ totalCount }}</strong>
+        <span>{{ todoCount }} still to do</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="metrics" aria-label="Tracker metrics">
+    <div class="metric">
+      <span>Completed</span>
+      <strong>{{ completedCount }}</strong>
+    </div>
+    <div class="metric">
+      <span>To do</span>
+      <strong>{{ todoCount }}</strong>
+    </div>
+    <div class="metric">
+      <span>Average confidence</span>
+      <strong>{{ averageConfidence }}/5</strong>
+    </div>
+  </section>
+
+  <section class="topic-grid" aria-label="Topic progress">
+    <article
+      class="topic-card"
+      *ngFor="let topic of topicStats"
+      [class.active]="selectedTopic === topic.name"
+      (click)="openTopicWindow(topic.name)"
+      (keydown.enter)="openTopicWindow(topic.name)"
+      (keydown.space)="openTopicWindow(topic.name)"
+      tabindex="0"
+    >
+      <div class="topic-heading">
+        <h2>{{ topic.name }}</h2>
+        <span>{{ topic.percent }}%</span>
+      </div>
+      <div class="bar">
+        <span [style.width.%]="topic.percent"></span>
+      </div>
+      <p>{{ topic.done }} done, {{ topic.todo }} to do, {{ topic.total }} total</p>
+    </article>
+  </section>
+
+  <section class="workspace">
+    <form class="add-problem" (ngSubmit)="addProblem()">
+      <div>
+        <p class="eyebrow">Add problem</p>
+        <h2>Drop a new LeetCode row into your tracker.</h2>
+      </div>
+
+      <label>
+        <span>Topic</span>
+        <input name="topic" list="topic-options" [(ngModel)]="newProblem.topic" />
+        <datalist id="topic-options">
+          <option *ngFor="let topic of topics" [value]="topic" [disabled]="topic === 'All'"></option>
+        </datalist>
+      </label>
+
+      <label>
+        <span>Problem</span>
+        <input
+          name="title"
+          [(ngModel)]="newProblem.title"
+          placeholder="Example: Merge Intervals"
+          required
+        />
+      </label>
+
+      <label>
+        <span>Difficulty</span>
+        <select name="difficulty" [(ngModel)]="newProblem.difficulty">
+          <option *ngFor="let difficulty of difficulties" [value]="difficulty">
+            {{ difficulty }}
+          </option>
+        </select>
+      </label>
+
+      <label>
+        <span>LeetCode link</span>
+        <input
+          name="leetcodeUrl"
+          [(ngModel)]="newProblem.leetcodeUrl"
+          placeholder="Optional, search link is auto-created"
+        />
+      </label>
+
+      <button type="submit" class="primary-action">Add</button>
+    </form>
+
+    <div class="toolbar">
+      <div class="tabs" aria-label="Topic filter">
+        <button
+          type="button"
+          *ngFor="let topic of topics"
+          [class.selected]="selectedTopic === topic"
+          (click)="selectedTopic = topic"
+        >
+          {{ topic }}
+        </button>
+      </div>
+
+      <label class="search">
+        <span>Search</span>
+        <input type="search" [(ngModel)]="query" placeholder="Topic, problem, or note" />
+      </label>
+    </div>
+
+    <div class="filter-sort-strip">
+      <label>
+        <span>Status</span>
+        <select
+          [ngModel]="statusFilter"
+          (ngModelChange)="setStatusFilter($event)"
+          name="statusFilter"
+        >
+          <option value="All">All</option>
+          <option *ngFor="let status of statuses" [value]="status">{{ status }}</option>
+        </select>
+      </label>
+
+      <label>
+        <span>Difficulty</span>
+        <select
+          [ngModel]="difficultyFilter"
+          (ngModelChange)="setDifficultyFilter($event)"
+          name="difficultyFilter"
+        >
+          <option value="All">All</option>
+          <option *ngFor="let difficulty of difficulties" [value]="difficulty">
+            {{ difficulty }}
+          </option>
+        </select>
+      </label>
+
+      <label>
+        <span>Sort by</span>
+        <select [ngModel]="sortKey" (ngModelChange)="setSort($event)" name="sortKey">
+          <option *ngFor="let option of sortOptions" [value]="option.value">
+            {{ option.label }}
+          </option>
+        </select>
+      </label>
+
+      <div class="segmented" aria-label="Sort direction">
+        <button
+          type="button"
+          [class.selected]="sortDirection === 'asc'"
+          (click)="setSortDirection('asc')"
+        >
+          Asc
+        </button>
+        <button
+          type="button"
+          [class.selected]="sortDirection === 'desc'"
+          (click)="setSortDirection('desc')"
+        >
+          Desc
+        </button>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>
+              <button type="button" class="sort-header" (click)="setSort('topic')">
+                Topic <span *ngIf="sortKey === 'topic'">{{ sortDirection }}</span>
+              </button>
+            </th>
+            <th>
+              <button type="button" class="sort-header" (click)="setSort('title')">
+                Problem row <span *ngIf="sortKey === 'title'">{{ sortDirection }}</span>
+              </button>
+            </th>
+            <th>
+              <button type="button" class="sort-header" (click)="setSort('difficulty')">
+                Difficulty <span *ngIf="sortKey === 'difficulty'">{{ sortDirection }}</span>
+              </button>
+            </th>
+            <th>LeetCode</th>
+            <th>
+              <button type="button" class="sort-header" (click)="setSort('status')">
+                Status <span *ngIf="sortKey === 'status'">{{ sortDirection }}</span>
+              </button>
+            </th>
+            <th>
+              <button type="button" class="sort-header" (click)="setSort('confidence')">
+                Confidence <span *ngIf="sortKey === 'confidence'">{{ sortDirection }}</span>
+              </button>
+            </th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let row of paginatedRows; trackBy: trackById">
+            <td>
+              <span class="topic-chip">{{ row.topic }}</span>
+            </td>
+            <td class="problem-name">{{ row.title }}</td>
+            <td>
+              <span class="difficulty" [class]="row.difficulty.toLowerCase()">
+                {{ row.difficulty }}
+              </span>
+            </td>
+            <td>
+              <a class="leetcode-link" [href]="row.leetcodeUrl" target="_blank" rel="noreferrer">
+                Open
+              </a>
+            </td>
+            <td>
+              <button
+                type="button"
+                class="done-toggle"
+                [class.done]="row.status === 'done'"
+                (click)="toggleStatus(row)"
+                [attr.aria-pressed]="row.status === 'done'"
+              >
+                <span></span>
+                {{ row.status === 'done' ? 'done' : 'todo' }}
+              </button>
+            </td>
+            <td class="confidence-cell">
+              <input
+                type="range"
+                min="1"
+                max="5"
+                [(ngModel)]="row.confidence"
+                (input)="save()"
+                [attr.aria-label]="'Confidence for ' + row.title"
+              />
+              <strong>{{ row.confidence }}</strong>
+            </td>
+            <td>
+              <textarea
+                [(ngModel)]="row.notes"
+                (input)="save()"
+                placeholder="Add notes, patterns, mistakes..."
+                [attr.aria-label]="'Notes for ' + row.title"
+              ></textarea>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pagination-strip bottom">
+      <p>
+        Showing {{ visibleStart }}-{{ visibleEnd }} of {{ filteredRows.length }}
+      </p>
+
+      <div class="pager-controls">
+        <label>
+          <span>Rows</span>
+          <select [ngModel]="pageSize" (ngModelChange)="setPageSize($event)" name="pageSize">
+            <option *ngFor="let size of pageSizeOptions" [value]="size">{{ size }}</option>
+          </select>
+        </label>
+
+        <button type="button" (click)="goToPage(1)" [disabled]="currentPage === 1">
+          First
+        </button>
+        <button type="button" (click)="goToPage(currentPage - 1)" [disabled]="currentPage === 1">
+          Prev
+        </button>
+        <strong>Page {{ currentPage }} / {{ totalPages }}</strong>
+        <button
+          type="button"
+          (click)="goToPage(currentPage + 1)"
+          [disabled]="currentPage === totalPages"
+        >
+          Next
+        </button>
+        <button type="button" (click)="goToPage(totalPages)" [disabled]="currentPage === totalPages">
+          Last
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-actions">
+      <p>Progress is saved locally in this browser</p>
+      <button type="button" class="reset" (click)="resetProgress()">Reset progress</button>
+    </div>
+  </section>
+
+  <section class="topic-modal" *ngIf="activeTopicWindow" (click)="closeTopicWindow()">
+    <article class="topic-window" (click)="$event.stopPropagation()">
+      <header>
+        <div>
+          <p class="eyebrow">Topic window</p>
+          <h2>{{ activeTopicWindow }}</h2>
+          <span *ngIf="activeTopicStat">
+            {{ activeTopicStat.done }} solved of {{ activeTopicStat.total }}
+          </span>
+        </div>
+        <button type="button" class="icon-button" (click)="closeTopicWindow()" aria-label="Close topic window">
+          X
+        </button>
+      </header>
+
+      <div class="modal-bar" *ngIf="activeTopicStat">
+        <span [style.width.%]="activeTopicStat.percent"></span>
+      </div>
+
+      <div class="topic-problem-list">
+        <article class="problem-card" *ngFor="let row of activeTopicRows; trackBy: trackById">
+          <div>
+            <span class="difficulty" [class]="row.difficulty.toLowerCase()">{{ row.difficulty }}</span>
+            <h3>{{ row.title }}</h3>
+            <p>{{ row.status }} - confidence {{ row.confidence }}/5</p>
+          </div>
+
+          <a class="leetcode-link" [href]="row.leetcodeUrl" target="_blank" rel="noreferrer">
+            LeetCode
+          </a>
+        </article>
+      </div>
+    </article>
+  </section>
+</main>
